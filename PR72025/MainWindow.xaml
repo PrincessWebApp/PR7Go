@@ -1,0 +1,25 @@
+﻿<Window x:Class="PR72025.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PR72025"
+        mc:Ignorable="d"
+        Title="Строительные расчеты" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,10">
+            <Button x:Name="btnWallpaper" Content="Рассчитать рулоны обоев" Width="180" Margin="5" Click="btnWallpaper_Click"/>
+            <Button x:Name="btnLinoleum" Content="Рассчитать линолеум" Width="140" Margin="5" Click="btnLinoleum_Click"/>
+            <Button x:Name="btnPaint" Content="Рассчитать краску" Width="140" Margin="5" Click="btnPaint_Click"/>
+        </StackPanel>
+
+        <TextBox x:Name="txtOutput" Grid.Row="1" Height="150" VerticalScrollBarVisibility="Auto" TextWrapping="Wrap" IsReadOnly="True"/>
+
+    </Grid>
+</Window>
